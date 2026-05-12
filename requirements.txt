@@ -1,0 +1,19 @@
+# requirements.txt
+# CoffeeAgtronBot – Estimasi Skor Agtron Biji Kopi
+# Diuji pada Python 3.13
+
+# Deep Learning
+tensorflow>=2.16.0
+
+# Image Processing
+opencv-python>=4.9.0
+scikit-image>=0.23.0
+numpy>=1.26.0
+Pillow>=10.3.0
+
+# Telegram Bot (versi stabil, kompatibel dengan Monkey Patching Python 3.13)
+python-telegram-bot>=20.7
+
+# Visualisasi & Utilitas
+matplotlib>=3.8.0
+scikit-learn>=1.4.0
